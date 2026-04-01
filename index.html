@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather Trend Planner</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Weather Trend Planner</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city" />
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="weatherInfo" class="card hidden">
+      <h2 id="cityName"></h2>
+      <p id="temp"></p>
+      <p id="condition"></p>
+    </div>
+
+    <div class="card hidden" id="chartContainer">
+      <h3>Temperature Trend</h3>
+      <canvas id="weatherChart"></canvas>
+    </div>
+
+    <div class="card hidden" id="insightBox">
+      <h3>Insight</h3>
+      <p id="insight"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
